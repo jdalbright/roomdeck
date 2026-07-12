@@ -1,0 +1,42 @@
+{
+  "name": "roomdeck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Real-time rooms and party games.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@livekit/components-react": "2.9.23",
+    "@upstash/redis": "1.38.0",
+    "clsx": "2.1.1",
+    "livekit-client": "2.20.1",
+    "livekit-server-sdk": "2.17.0",
+    "lucide-react": "1.24.0",
+    "nanoid": "5.1.6",
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "tailwind-merge": "3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.2",
+    "@types/node": "24.10.13",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.2",
+    "eslint-config-next": "16.2.10",
+    "tailwindcss": "4.3.2",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
